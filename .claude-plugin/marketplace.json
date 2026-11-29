@@ -98,6 +98,19 @@
       "license": "MIT",
       "homepage": "https://github.com/Leonxlnx/cook",
       "category": "design"
+    },
+    {
+      "name": "taste-skill",
+      "description": "Taste Skill (1 skills) by Leon Lin (leonxlnx): design-taste-frontend: professional company websites without generic AI patterns, checked in a real browser.",
+      "version": "1.0.0+952435f",
+      "source": "./plugins/taste-skill",
+      "author": {
+        "name": "Leon Lin (leonxlnx)",
+        "url": "https://github.com/Leonxlnx/taste-skill"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/Leonxlnx/taste-skill",
+      "category": "design"
     }
   ]
 }

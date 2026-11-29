@@ -12,6 +12,7 @@ and **Codex**. Each library is one plugin, copied unmodified from its upstream r
 | `thecsiz-tastemaker` | 1 | [Thecsiz/tastemaker](https://github.com/Thecsiz/tastemaker) @ [`e39f724`](https://github.com/Thecsiz/tastemaker/commit/e39f724b0596e73931ab2884c812d945f4bb0cbc) | Design-critique skill backed by a taste knowledge base (MIT code, CC BY 4.0 knowledge base). |
 | `pro-design-critique` | 2 | [jodybrewster/pro-dev-skillset](https://github.com/jodybrewster/pro-dev-skillset) @ [`d23bfa6`](https://github.com/jodybrewster/pro-dev-skillset/commit/d23bfa691e053e801759df30584d093cdfe04bb1) | Screen critique and perception-law based design review (from the pro-design plugin). |
 | `cook` | 1 | [Leonxlnx/cook](https://github.com/Leonxlnx/cook) @ [`b23cac6`](https://github.com/Leonxlnx/cook/commit/b23cac6fd9439dfddcab61b14808e7bf72549b46) | Cook skill by Leonxlnx. |
+| `taste-skill` | 1 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) @ [`952435f`](https://github.com/Leonxlnx/taste-skill/commit/952435f63acece7d2fcb4b4d3c1786c1c43603e0) | design-taste-frontend: professional company websites without generic AI patterns, checked in a real browser. |
 
 ## Licensing
 
@@ -39,6 +40,9 @@ codex plugin add emil-kowalski@design-skills
 ```
 
 ## Notes
+
+- `taste-skill` is vendored because the upstream repo has no `.claude-plugin/plugin.json`, which claude.ai
+  requires. Its SKILL.md declares a Claude Code Stop hook (a browser finish gate); claude.ai ignores it.
 
 - `mengto` includes Meng To's personal workflow skills. `workflow-ship-change` treats pushing to `main`
   as pre-authorized; review it before relying on it.
