@@ -1,0 +1,16 @@
+{
+  "name": "elaya-redesign",
+  "version": "1.0.0+7df13f6",
+  "description": "Elaya Redesign Skill (1 skills) by Elaya Design: Redesign existing projects without losing brand or content.",
+  "author": {
+    "name": "Elaya Design",
+    "url": "https://github.com/elayadesign/redesign-skill"
+  },
+  "homepage": "https://github.com/elayadesign/redesign-skill",
+  "repository": "https://github.com/alo-exp/design-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "design"
+  ]
+}

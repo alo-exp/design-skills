@@ -1,0 +1,26 @@
+{
+  "name": "thecsiz-tastemaker",
+  "version": "1.0.0+e39f724",
+  "description": "Tastemaker (design critique) (1 skills) by Jason Csizmadi: Design-critique skill backed by a taste knowledge base (MIT code, CC BY 4.0 knowledge base).",
+  "author": {
+    "name": "Jason Csizmadi",
+    "url": "https://github.com/Thecsiz/tastemaker"
+  },
+  "homepage": "https://github.com/Thecsiz/tastemaker",
+  "repository": "https://github.com/alo-exp/design-skills",
+  "license": "MIT AND CC-BY-4.0",
+  "keywords": [
+    "skills",
+    "design"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Tastemaker (design critique)",
+    "shortDescription": "Design-critique skill backed by a taste knowledge base (MIT code, CC BY 4.0 knowledge base).",
+    "longDescription": "Tastemaker (design critique) (1 skills) by Jason Csizmadi: Design-critique skill backed by a taste knowledge base (MIT code, CC BY 4.0 knowledge base). Vendored from https://github.com/Thecsiz/tastemaker @ e39f724.",
+    "developerName": "Jason Csizmadi",
+    "category": "Design",
+    "capabilities": [],
+    "websiteURL": "https://github.com/Thecsiz/tastemaker"
+  }
+}

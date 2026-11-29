@@ -1,0 +1,16 @@
+{
+  "name": "pro-design-critique",
+  "version": "1.0.0+d23bfa6",
+  "description": "Screen Critique & Perception Laws (2 skills) by Jody Brewster: Screen critique and perception-law based design review (from the pro-design plugin).",
+  "author": {
+    "name": "Jody Brewster",
+    "url": "https://github.com/jodybrewster/pro-dev-skillset"
+  },
+  "homepage": "https://github.com/jodybrewster/pro-dev-skillset",
+  "repository": "https://github.com/alo-exp/design-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "design"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "cook",
+  "version": "1.0.0+b23cac6",
+  "description": "Cook (1 skills) by Leonxlnx: Cook skill by Leonxlnx.",
+  "author": {
+    "name": "Leonxlnx",
+    "url": "https://github.com/Leonxlnx/cook"
+  },
+  "homepage": "https://github.com/Leonxlnx/cook",
+  "repository": "https://github.com/alo-exp/design-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "design"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cook",
+    "shortDescription": "Cook skill by Leonxlnx.",
+    "longDescription": "Cook (1 skills) by Leonxlnx: Cook skill by Leonxlnx. Vendored from https://github.com/Leonxlnx/cook @ b23cac6.",
+    "developerName": "Leonxlnx",
+    "category": "Design",
+    "capabilities": [],
+    "websiteURL": "https://github.com/Leonxlnx/cook"
+  }
+}

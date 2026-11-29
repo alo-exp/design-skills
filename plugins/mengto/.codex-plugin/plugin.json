@@ -1,0 +1,26 @@
+{
+  "name": "mengto",
+  "version": "1.0.0+93b6c19",
+  "description": "Meng To Skills (233 skills) by Meng To: Scroll storytelling, motion, UI prompting, web design, 3D, illustration, media and web-game skills.",
+  "author": {
+    "name": "Meng To",
+    "url": "https://github.com/mengto/skills"
+  },
+  "homepage": "https://github.com/mengto/skills",
+  "repository": "https://github.com/alo-exp/design-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "design"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Meng To Skills",
+    "shortDescription": "Scroll storytelling, motion, UI prompting, web design, 3D, illustration, media and web-game skills.",
+    "longDescription": "Meng To Skills (233 skills) by Meng To: Scroll storytelling, motion, UI prompting, web design, 3D, illustration, media and web-game skills. Vendored from https://github.com/mengto/skills @ 93b6c19.",
+    "developerName": "Meng To",
+    "category": "Design",
+    "capabilities": [],
+    "websiteURL": "https://github.com/mengto/skills"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "name": "design-skills",
+  "interface": {
+    "displayName": "Design Skills (vendored)"
+  },
+  "plugins": [
+    {
+      "name": "mengto",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mengto"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "emil-kowalski",
+      "source": {
+        "source": "local",
+        "path": "./plugins/emil-kowalski"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "elaya-ai-design",
+      "source": {
+        "source": "local",
+        "path": "./plugins/elaya-ai-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "elaya-redesign",
+      "source": {
+        "source": "local",
+        "path": "./plugins/elaya-redesign"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "thecsiz-tastemaker",
+      "source": {
+        "source": "local",
+        "path": "./plugins/thecsiz-tastemaker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "pro-design-critique",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pro-design-critique"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    },
+    {
+      "name": "cook",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cook"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}

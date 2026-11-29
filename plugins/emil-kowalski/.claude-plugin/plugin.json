@@ -1,0 +1,16 @@
+{
+  "name": "emil-kowalski",
+  "version": "1.0.0+64eb3de",
+  "description": "Emil Kowalski Skills (20 skills) by Emil Kowalski: Design engineering, animation (animate, vocabulary, performance, review), Apple design, gestures and prototyping.",
+  "author": {
+    "name": "Emil Kowalski",
+    "url": "https://github.com/emilkowalski/skills"
+  },
+  "homepage": "https://github.com/emilkowalski/skills",
+  "repository": "https://github.com/alo-exp/design-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "design"
+  ]
+}

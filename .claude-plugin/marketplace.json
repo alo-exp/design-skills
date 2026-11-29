@@ -1,0 +1,103 @@
+{
+  "name": "design-skills",
+  "owner": {
+    "name": "alo-exp",
+    "url": "https://github.com/alo-exp"
+  },
+  "metadata": {
+    "description": "Vendored third-party design skill libraries, one plugin per library."
+  },
+  "plugins": [
+    {
+      "name": "mengto",
+      "description": "Meng To Skills (233 skills) by Meng To: Scroll storytelling, motion, UI prompting, web design, 3D, illustration, media and web-game skills.",
+      "version": "1.0.0+93b6c19",
+      "source": "./plugins/mengto",
+      "author": {
+        "name": "Meng To",
+        "url": "https://github.com/mengto/skills"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/mengto/skills",
+      "category": "design"
+    },
+    {
+      "name": "emil-kowalski",
+      "description": "Emil Kowalski Skills (20 skills) by Emil Kowalski: Design engineering, animation (animate, vocabulary, performance, review), Apple design, gestures and prototyping.",
+      "version": "1.0.0+64eb3de",
+      "source": "./plugins/emil-kowalski",
+      "author": {
+        "name": "Emil Kowalski",
+        "url": "https://github.com/emilkowalski/skills"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/emilkowalski/skills",
+      "category": "design"
+    },
+    {
+      "name": "elaya-ai-design",
+      "description": "Elaya AI Design Skills (2 skills) by Elaya Design: Landing-page design and Figma designer skills.",
+      "version": "1.0.0+456d9e0",
+      "source": "./plugins/elaya-ai-design",
+      "author": {
+        "name": "Elaya Design",
+        "url": "https://github.com/elayadesign/ai-design-skills"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/elayadesign/ai-design-skills",
+      "category": "design"
+    },
+    {
+      "name": "elaya-redesign",
+      "description": "Elaya Redesign Skill (1 skills) by Elaya Design: Redesign existing projects without losing brand or content.",
+      "version": "1.0.0+7df13f6",
+      "source": "./plugins/elaya-redesign",
+      "author": {
+        "name": "Elaya Design",
+        "url": "https://github.com/elayadesign/redesign-skill"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/elayadesign/redesign-skill",
+      "category": "design"
+    },
+    {
+      "name": "thecsiz-tastemaker",
+      "description": "Tastemaker (design critique) (1 skills) by Jason Csizmadi: Design-critique skill backed by a taste knowledge base (MIT code, CC BY 4.0 knowledge base).",
+      "version": "1.0.0+e39f724",
+      "source": "./plugins/thecsiz-tastemaker",
+      "author": {
+        "name": "Jason Csizmadi",
+        "url": "https://github.com/Thecsiz/tastemaker"
+      },
+      "license": "MIT AND CC-BY-4.0",
+      "homepage": "https://github.com/Thecsiz/tastemaker",
+      "category": "design"
+    },
+    {
+      "name": "pro-design-critique",
+      "description": "Screen Critique & Perception Laws (2 skills) by Jody Brewster: Screen critique and perception-law based design review (from the pro-design plugin).",
+      "version": "1.0.0+d23bfa6",
+      "source": "./plugins/pro-design-critique",
+      "author": {
+        "name": "Jody Brewster",
+        "url": "https://github.com/jodybrewster/pro-dev-skillset"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/jodybrewster/pro-dev-skillset",
+      "category": "design"
+    },
+    {
+      "name": "cook",
+      "description": "Cook (1 skills) by Leonxlnx: Cook skill by Leonxlnx.",
+      "version": "1.0.0+b23cac6",
+      "source": "./plugins/cook",
+      "author": {
+        "name": "Leonxlnx",
+        "url": "https://github.com/Leonxlnx/cook"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/Leonxlnx/cook",
+      "category": "design"
+    }
+  ]
+}

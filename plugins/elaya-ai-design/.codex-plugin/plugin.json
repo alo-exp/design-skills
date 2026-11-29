@@ -1,0 +1,26 @@
+{
+  "name": "elaya-ai-design",
+  "version": "1.0.0+456d9e0",
+  "description": "Elaya AI Design Skills (2 skills) by Elaya Design: Landing-page design and Figma designer skills.",
+  "author": {
+    "name": "Elaya Design",
+    "url": "https://github.com/elayadesign/ai-design-skills"
+  },
+  "homepage": "https://github.com/elayadesign/ai-design-skills",
+  "repository": "https://github.com/alo-exp/design-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "design"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Elaya AI Design Skills",
+    "shortDescription": "Landing-page design and Figma designer skills.",
+    "longDescription": "Elaya AI Design Skills (2 skills) by Elaya Design: Landing-page design and Figma designer skills. Vendored from https://github.com/elayadesign/ai-design-skills @ 456d9e0.",
+    "developerName": "Elaya Design",
+    "category": "Design",
+    "capabilities": [],
+    "websiteURL": "https://github.com/elayadesign/ai-design-skills"
+  }
+}

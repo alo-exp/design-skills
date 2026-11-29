@@ -1,0 +1,46 @@
+# design-skills
+
+A vendored marketplace of third-party design skill libraries for **Claude** (Claude Code, claude.ai)
+and **Codex**. Each library is one plugin, copied unmodified from its upstream repo at the commit shown.
+
+| Plugin | Skills | Upstream | Contents |
+|---|---|---|---|
+| `mengto` | 233 | [mengto/skills](https://github.com/mengto/skills) @ [`93b6c19`](https://github.com/mengto/skills/commit/93b6c196a1c0511128a82be7d23ed25f0e7a1d6b) | Scroll storytelling, motion, UI prompting, web design, 3D, illustration, media and web-game skills. |
+| `emil-kowalski` | 20 | [emilkowalski/skills](https://github.com/emilkowalski/skills) @ [`64eb3de`](https://github.com/emilkowalski/skills/commit/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c) | Design engineering, animation (animate, vocabulary, performance, review), Apple design, gestures and prototyping. |
+| `elaya-ai-design` | 2 | [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) @ [`456d9e0`](https://github.com/elayadesign/ai-design-skills/commit/456d9e0d3e2d84c748bb143c6ca3d90c45e16213) | Landing-page design and Figma designer skills. |
+| `elaya-redesign` | 1 | [elayadesign/redesign-skill](https://github.com/elayadesign/redesign-skill) @ [`7df13f6`](https://github.com/elayadesign/redesign-skill/commit/7df13f6a289f4a7f91c5fe3efd70f51fd584ec28) | Redesign existing projects without losing brand or content. |
+| `thecsiz-tastemaker` | 1 | [Thecsiz/tastemaker](https://github.com/Thecsiz/tastemaker) @ [`e39f724`](https://github.com/Thecsiz/tastemaker/commit/e39f724b0596e73931ab2884c812d945f4bb0cbc) | Design-critique skill backed by a taste knowledge base (MIT code, CC BY 4.0 knowledge base). |
+| `pro-design-critique` | 2 | [jodybrewster/pro-dev-skillset](https://github.com/jodybrewster/pro-dev-skillset) @ [`d23bfa6`](https://github.com/jodybrewster/pro-dev-skillset/commit/d23bfa691e053e801759df30584d093cdfe04bb1) | Screen critique and perception-law based design review (from the pro-design plugin). |
+| `cook` | 1 | [Leonxlnx/cook](https://github.com/Leonxlnx/cook) @ [`b23cac6`](https://github.com/Leonxlnx/cook/commit/b23cac6fd9439dfddcab61b14808e7bf72549b46) | Cook skill by Leonxlnx. |
+
+## Licensing
+
+Every skill remains the work of its upstream author. Each plugin folder carries the upstream
+license file(s): MIT for all libraries, plus CC BY 4.0 for the Tastemaker knowledge base
+(`plugins/thecsiz-tastemaker/skills/tastemaker/kb/`, "Tastemaker by Jason Csizmadi, licensed under CC BY 4.0").
+This repository only repackages them.
+
+## Install
+
+**Claude Code**
+
+```
+/plugin marketplace add alo-exp/design-skills
+/plugin install emil-kowalski@design-skills
+```
+
+**claude.ai**: Customize → Plugins → Add → Add marketplace → Add from a repository → `alo-exp/design-skills`.
+
+**Codex**
+
+```
+codex plugin marketplace add alo-exp/design-skills
+codex plugin add emil-kowalski@design-skills
+```
+
+## Notes
+
+- `mengto` includes Meng To's personal workflow skills. `workflow-ship-change` treats pushing to `main`
+  as pre-authorized; review it before relying on it.
+- To update a library, re-copy its skills from upstream into `plugins/<name>/skills/` and bump the
+  version in both plugin manifests.
