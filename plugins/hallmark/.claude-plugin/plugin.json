@@ -1,0 +1,16 @@
+{
+  "name": "hallmark",
+  "version": "1.0.0+04977e1",
+  "description": "Hallmark (1 skills) by Nutlope: Design skill that refuses to look AI-generated: 50 themes, sloplint checks and browser renders.",
+  "author": {
+    "name": "Nutlope",
+    "url": "https://github.com/Nutlope/hallmark"
+  },
+  "homepage": "https://github.com/Nutlope/hallmark",
+  "repository": "https://github.com/alo-exp/design-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "design"
+  ]
+}

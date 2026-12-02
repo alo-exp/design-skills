@@ -111,6 +111,19 @@
       "license": "MIT",
       "homepage": "https://github.com/Leonxlnx/taste-skill",
       "category": "design"
+    },
+    {
+      "name": "hallmark",
+      "description": "Hallmark (1 skills) by Nutlope: Design skill that refuses to look AI-generated: 50 themes, sloplint checks and browser renders.",
+      "version": "1.0.0+04977e1",
+      "source": "./plugins/hallmark",
+      "author": {
+        "name": "Nutlope",
+        "url": "https://github.com/Nutlope/hallmark"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/Nutlope/hallmark",
+      "category": "design"
     }
   ]
 }
