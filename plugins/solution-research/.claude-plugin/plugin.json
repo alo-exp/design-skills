@@ -1,0 +1,16 @@
+{
+  "name": "solution-research",
+  "version": "1.0.0+ad1d071",
+  "description": "Solution Research (1 skills) by alo-exp: Landscape research and rigorous comparison of candidate solutions: discovery ledger, evidence-quoted feature matrix, rubric scores, licence and maturity gates, best-of combinations.",
+  "author": {
+    "name": "alo-exp",
+    "url": "https://github.com/alo-exp/silver-bullet"
+  },
+  "homepage": "https://github.com/alo-exp/silver-bullet",
+  "repository": "https://github.com/alo-exp/design-skills",
+  "license": "BUSL-1.1",
+  "keywords": [
+    "skills",
+    "research"
+  ]
+}
